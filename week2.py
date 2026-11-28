@@ -29,17 +29,18 @@
 # print(name.format(name = "Alice", age = 30)) # Displays "Alice is 30 years old."
 
 
+def name_function():
+    name = input("Enter your full name: ")
+    find_space_index = name.find(" ")
+    print("Space_index: ", find_space_index)
 
+    first_name = name[:find_space_index]
+    last_name = name[find_space_index + 1:]
+    print("First Name: ", first_name)
+    print("Last Name: ", last_name)
+    print(f"Split name: {name.split(' ')}")
+    print(f"Capitalized Name: {name.capitalize()}")
+    name = "Hi, my name is {first_name} {last_name}."
+    print(name.format(first_name = first_name, last_name = last_name))
 
-name = input("Enter your full name: ")
-find_space_index = name.find(" ")
-print("Space_index: ", find_space_index)
-
-first_name = name[:find_space_index]
-last_name = name[find_space_index + 1:]
-print("First Name: ", first_name)
-print("Last Name: ", last_name)
-print(f"Split name: {name.split(' ')}")
-print(f"Capitalized Name: {name.capitalize()}")
-name = "Hi, my name is {first_name} {last_name}."
-print(name.format(first_name = first_name, last_name = last_name)) 
+name_function()

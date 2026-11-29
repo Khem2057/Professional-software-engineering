@@ -14,6 +14,10 @@ developer_hourly_rate = input("Enter the developer's hourly rate: ")
 
 # Ask whether the bug is reproducible (yes or no). 
 is_reproducible = input("Is the bug reproducible? (yes or no): ")
+if is_reproducible.lower() == 'yes':
+    is_reproducible = True
+else:
+    is_reproducible = False
 
 # Calculate the estimated fixing cost. 
 estimated_fixing_cost = float(estimated_hours) * float(developer_hourly_rate)
@@ -69,5 +73,5 @@ print(f"Total Estimated Development Time (including testing): {total_estimated_t
 print(f"Total Estimated Cost (including testing): ${total_estimated_cost:.2f}")
 
 print("\nBug Analysis: \n")
-bug_analysis(bug_severity, float(estimated_hours), total_estimated_cost, is_reproducible.lower() == 'yes')
+bug_analysis(bug_severity, float(estimated_hours), total_estimated_cost, is_reproducible)
 

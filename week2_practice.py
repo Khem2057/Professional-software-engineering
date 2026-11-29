@@ -70,3 +70,4 @@ print(f"Total Estimated Cost (including testing): ${total_estimated_cost:.2f}")
 
 print("\nBug Analysis: \n")
 bug_analysis(bug_severity, float(estimated_hours), total_estimated_cost, is_reproducible.lower() == 'yes')
+
